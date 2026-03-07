@@ -107,3 +107,8 @@ java --module-path /usr/local/lib/javafx-sdk-25.0.2/lib \
 4. Click another room to select it as the **destination** (highlighted in red).
 5. The shortest route is computed and animated on the map, with step-by-step directions shown in the side panel.
 6. Use the search box to find a department by name and jump to its floor.
+
+
+## License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
