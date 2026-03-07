@@ -1,0 +1,11 @@
+# Mac
+.DS_Store
+
+# Java compiled files
+*.class
+
+# build output
+out/
+
+# IDE
+.vscode/
